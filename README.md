@@ -57,7 +57,17 @@ See the infrastructure architecture diagram in the project repository.
 
 ## Screenshots
 
-Screenshots of the Grafana dashboards will be added here.
+### Ubuntu Server
+![Ubuntu Dashboard](screenshots/Ubuntu-Dashboard.png)
+
+### Windows Server
+![Windows Dashboard](screenshots/Windows-Dashboard.png)
+
+### pfSense Firewall
+![pfSense Dashboard](screenshots/pfSense-Dashboard.png)
+
+### Infrastructure Architecture
+![Architecture Diagram](screenshots/Architecture-Diagram.png)
 
 ## Skills demonstrated
 
