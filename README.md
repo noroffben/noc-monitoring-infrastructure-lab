@@ -51,10 +51,11 @@ Tested:
 
 All tests successfully generated incident and recovery notifications.
 
-## Architecture
+## Architecture Diagram
 
-### Infrastructure Architecture
-![Architecture Diagram](screenshots/Architecture-Diagram.png)
+The diagram below illustrates the lab infrastructure, network connections, monitoring setup, and alerting workflow.
+
+![Infrastructure Architecture](screenshots/Architecture-Diagram.png)
 
 ## Screenshots
 
