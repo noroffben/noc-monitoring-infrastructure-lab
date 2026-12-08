@@ -53,7 +53,8 @@ All tests successfully generated incident and recovery notifications.
 
 ## Architecture
 
-See the infrastructure architecture diagram in the project repository.
+### Infrastructure Architecture
+![Architecture Diagram](screenshots/Architecture-Diagram.png)
 
 ## Screenshots
 
@@ -65,9 +66,6 @@ See the infrastructure architecture diagram in the project repository.
 
 ### pfSense Firewall
 ![pfSense Dashboard](screenshots/pfSense-Dashboard.png)
-
-### Infrastructure Architecture
-![Architecture Diagram](screenshots/Architecture-Diagram.png)
 
 ## Skills demonstrated
 
