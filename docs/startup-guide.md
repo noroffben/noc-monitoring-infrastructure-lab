@@ -11,7 +11,7 @@
 3. Windows Server 2022 - PowerShell as Administrator:
 - Start-Service "Zabbix Agent 2"
 4. Open Grafana:
-- http://192.168.218.158:3000
+http://192.168.x.x:3000
 Check your dashboards.
 
 
