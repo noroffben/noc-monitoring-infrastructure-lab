@@ -1,4 +1,4 @@
-NOC Project - Startup
+## NOC Project - Startup
 1. Start VMware machines (in this order):
 1. pfSense
 2. Ubuntu Server (noc-server)
@@ -15,7 +15,7 @@ http://192.168.218.158:3000
 Check your dashboards.
 
 
-NOC Lab Startup & Troubleshooting Cheat Sheet for both Windows and Ubuntu.
+## NOC Lab Startup & Troubleshooting Cheat Sheet for both Windows and Ubuntu.
 Windows Server 2022 (PowerShell – Administrator)
 Start-Service "Zabbix Agent 2"
 Get-Service "Zabbix Agent 2"
